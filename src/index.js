@@ -33,15 +33,27 @@ export default {
 				position: 'relative',
 			}}>
 				{/* Watermark */}
-				<span style={{
+				<div style={{
 					position: 'absolute',
 					bottom: '30px',
 					right: '40px',
-					fontSize: '20px',
-					color: '#ccc',
+					display: 'flex',
+					alignItems: 'center',
+					gap: '8px',
 				}}>
-					rebit.cc
-				</span>
+					<img
+						src="https://rebit.cc/icons/icon-48x48.png"
+						width={24}
+						height={24}
+						style={{ borderRadius: '4px' }}
+					/>
+					<span style={{
+						fontSize: '20px',
+						color: '#ccc',
+					}}>
+						rebit.cc
+					</span>
+				</div>
 				{/* Top section with avatar and info */}
 				<div style={{
 					display: 'flex',
